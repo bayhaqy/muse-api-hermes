@@ -1,0 +1,12 @@
+muse-api-hermes
+Copyright (c) 2026 Bayhaqy - https://github.com/bayhaqy/muse-api-hermes
+
+This project is a derivative work of muse-ai-api
+(https://github.com/manishkumar1601/muse-ai-api, MIT License, Copyright (c) 2026 Manish).
+The original MIT license and copyright notice are kept in LICENSE as the license requires.
+
+Additions by Bayhaqy for Hermes Agent: complete multi-message replies, emulated tool calling
+(src/server/tool-bridge.ts), dead-socket recovery, CDP login helper, watchdog, Hermes docs.
+
+If you want to reuse this code, please fork the repository on GitHub rather than copying files,
+and keep LICENSE and this NOTICE.

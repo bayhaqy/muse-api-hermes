@@ -1,0 +1,43 @@
+# Secrets — session cookies, auth tokens, decrypted frames
+**/session.json
+**/sessions-store.json*
+**/storage_state.json
+**/cookies.json
+**/events.json
+**/chat_out.log
+**/attestation-dump.json
+**/proxy-debug.log
+
+# Phase 2 raw recorded Noise frames
+**/frames/
+
+# Phase 3 per-sweep output
+**/sweep_out/
+
+# Phase 2 extracted schemas re-render output (regenerable)
+phase2/schemas/
+recon/schemas/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Local probe files
+**/probes.json
+
+# Node
+node_modules/
+dist/
+.env*
+*.tsbuildinfo
+logs/
+!.env.example
